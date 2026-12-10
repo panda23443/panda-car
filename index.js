@@ -21,7 +21,13 @@
  }
  document.getElementById('pct').addEventListener('input',calc);
  document.getElementById('brand').addEventListener('change',calc);calc();
- document.querySelector('.car').addEventListener('click',function(){location.hash='#credit'});
+ document.querySelectorAll('.car').forEach(function(card){
+  card.addEventListener('click',function(){
+   document.getElementById('brand').selectedIndex=+card.dataset.brand;
+   document.getElementById('tc').selectedIndex=+card.dataset.brand;
+   calc();location.hash='#credit';
+  });
+ });
  document.getElementById('tform').addEventListener('submit',function(e){
   e.preventDefault();
   var f=['tn','tp','te'].map(function(i){return document.getElementById(i)});

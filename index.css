@@ -23,10 +23,10 @@ nav{display:flex;gap:12px;flex-wrap:wrap}
 .auto::after{content:"";position:absolute;left:12%;right:12%;bottom:-12px;height:24px;background:radial-gradient(circle at 12% 50%,#111 0 40%,transparent 42%),radial-gradient(circle at 88% 50%,#111 0 40%,transparent 42%)}
 .y{background:linear-gradient(180deg,#ffd21a,#d99a00)}.k{background:linear-gradient(180deg,#444,#111)}.w{background:linear-gradient(180deg,#fff,#cfd2d6)}
 h1.t{font-size:clamp(24px,4vw,40px);margin:36px 0 0}
-.catalog-grid{display:flex;flex-wrap:wrap;gap:24px;margin-top:48px}
-.car{width:min(100%,260px);background:var(--card);color:var(--ink);border-radius:32px;padding:10px 10px 16px;text-align:center;font-size:13px;font-weight:500;line-height:1.35;cursor:pointer;border:0;font-family:inherit}
-.car .ph{height:160px;border-radius:26px;background:linear-gradient(135deg,#ffd21a,#c98600);display:grid;place-items:center;font-size:56px;margin-bottom:10px}
-.car b{display:block;margin-top:2px}
+.catalog-grid{display:flex;flex-wrap:wrap;gap:32px;margin-top:64px}
+.car{width:min(100%,300px);display:flex;flex-direction:column;align-items:center;background:var(--card);color:var(--ink);border:0;border-radius:32px;padding:10px 10px 20px;text-align:center;font:600 14px/1.4 "Poppins","Segoe UI",Arial,sans-serif;cursor:pointer}
+.car img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:center 65%;border-radius:42%;margin-bottom:12px}
+.car b{font-weight:700}
 .calc{max-width:880px;margin:24px 0 0;background:var(--mauve);border-radius:6px;padding:clamp(18px,4vw,40px);display:grid;gap:32px}
 .calc h2{margin:0}
 .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:28px;align-items:end}
